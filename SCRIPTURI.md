@@ -27,9 +27,25 @@ python scripturi/parse_brosura.py brosura.pdf coduri.json
 ```
 
 Compară codurile, numărul de rânduri și totalurile cu PDF-ul. Formatul poate fi
-diferit de cel testat; aplică erata separat. Ieșirea extractorului folosește
-câmpurile `scoala`, `total`, `media`; agregatul istoric folosește `liceu`, `locuri`,
-`prag_2025` și **nu este direct interschimbabil** cu ieșirea extractorului.
+diferit de cel testat; aplică erata separat. Extractorul a fost testat pe broșura
+2026. Broșura 2025 are fonturi cu codificare nestandard și nu poate fi citită.
+Dacă broșura 2027 nu se extrage corect, completează tabelul manual din PDF.
+
+Ieșirea extractorului (și intrarea simulatorului) folosește câmpurile `scoala`,
+`specializare`, `total`, `media`. Agregatele istorice au alte câmpuri și **nu
+sunt direct interschimbabile**. Pentru a rula simularea pe pragurile oficiale 2026:
+
+```python
+import json
+date = json.load(open("date_istorice/praguri_oficiale_2025_2026.json"))["2026"]
+coduri = {cod: {"scoala": r["liceu"], "specializare": r["specializare"],
+                "total": r["locuri"], "media": r["ultima_medie"]}
+          for cod, r in date.items()}
+json.dump(coduri, open("coduri-2026.json", "w"), ensure_ascii=False, indent=1)
+```
+
+Aceasta este oferta **din 2026**, nu din 2027. Clasele neumplute au o „ultimă
+medie” care nu este un prag, iar simularea le va trata ca praguri.
 
 ## Ierarhie
 

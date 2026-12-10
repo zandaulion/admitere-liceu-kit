@@ -19,8 +19,9 @@ la verificări. Nu ai nevoie de Python pentru a citi sau completa șabloanele.
 Poți începe conversația cu:
 
 > „Ajută-mă să organizez opțiunile pentru admiterea la liceu în București.
-> Verifică întâi sursele oficiale din SURSE_2027.md. Spune ce este confirmat,
-> ce este proiect și ce lipsește. Nu cere date care încă nu există.”
+> Verifică întâi sursele oficiale din SURSE_2027.md și dacă au apărut modificări
+> după data ediției. Spune ce este confirmat și ce lipsește încă. Nu cere date
+> care încă nu există.”
 
 ## 2. Regulile pentru 2027 sunt finale
 
@@ -75,8 +76,9 @@ de candidați.
 
 În 2026, 144 din 424 de clase nu s-au umplut în prima etapă. La ele „ultima medie”
 nu este un prag. Compară pragurile între ani prin **poziția în ierarhie**, nu
-prin notă: aceeași medie a însemnat poziții diferite în 2025 și în 2026. Numărul total de locuri din oraș nu garantează un loc într-o listă
-restrânsă de preferințe.
+prin notă: aceeași medie a însemnat poziții diferite în 2025 și în 2026.
+Numărul total de locuri din oraș nu garantează un loc într-o listă restrânsă
+de preferințe.
 
 Simulatorul generează preferințe necunoscute după un model simplificat. Procentul
 unui rezultat este frecvența lui **în model**, nu probabilitatea reală de admitere.
