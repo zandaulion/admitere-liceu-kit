@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import zipfile
 
-EDITION = "2026-10-21.1"
+EDITION = "2026-12-10.1"
 PREFIX = "Admitere-Liceu-Kit-" + EDITION
 FILES = (
     "README.md", "START.html", "00_CITESTE_MAI_INTAI.md",
@@ -21,9 +21,14 @@ FILES = (
     "date_istorice/ces_praguri_2024_2025_2026.json",
     "date_istorice/bac_istoric_licee.json", "date_istorice/bac_provenienta.json",
     "date_istorice/generare_bac_din_bacplus.py",
+    "date_istorice/praguri_oficiale_2025_2026.json",
+    "date_istorice/praguri_oficiale_2026.csv",
+    "date_istorice/ierarhie_completa_2024_2026.json",
+    "date_istorice/bac_oficial_2024_2026.json",
+    "date_istorice/generare_din_date_oficiale.py",
     "scripturi/ierarhie.py", "scripturi/parse_brosura.py",
     "scripturi/simulare_repartizare.py", "scripturi/pachet.py",
-    "tests/test_starter.py", "tests/test_bac.py",
+    "tests/test_starter.py", "tests/test_bac.py", "tests/test_date_oficiale.py",
 )
 
 
@@ -62,7 +67,7 @@ def build(root, output, revision):
     with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED,
                          compresslevel=9) as z:
         for name, data in sorted(payload.items()):
-            info = zipfile.ZipInfo(PREFIX + "/" + name, (2026, 10, 21, 0, 0, 0))
+            info = zipfile.ZipInfo(PREFIX + "/" + name, (2026, 12, 10, 0, 0, 0))
             info.create_system = 3
             info.external_attr = 0o100644 << 16
             info.compress_type = zipfile.ZIP_DEFLATED

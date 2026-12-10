@@ -1,6 +1,6 @@
 # Citește mai întâi — Admitere Liceu București
 
-Ediția **21 octombrie 2026**. Acesta este un instrument de organizare pentru
+Ediția **10 decembrie 2026**. Acesta este un instrument de organizare pentru
 familii, nu o publicație oficială și nici o garanție de admitere.
 
 ## 1. Deschide fișierul potrivit
@@ -22,16 +22,23 @@ Poți începe conversația cu:
 > Verifică întâi sursele oficiale din SURSE_2027.md. Spune ce este confirmat,
 > ce este proiect și ce lipsește. Nu cere date care încă nu există.”
 
-## 2. Verifică sursele înainte de calendar
+## 2. Regulile pentru 2027 sunt finale
 
-La data ediției am identificat o consultare ministerială din **5 octombrie 2026**.
-Nu confirmăm prin ea existența unui ordin final. Nu folosi datele din proiectul
-din august sau din anul precedent drept termene pentru 2027.
+Metodologia (OMEC nr. 5.830/2026, MO din 2 decembrie 2026) și calendarul
+(OMEC nr. 5.831/2026) sunt publicate. Pe scurt:
 
-Descarcă din surse oficiale ordinul și anexele anului curent, broșura și erata
-ISMB. Notează în [modele/termene.csv](modele/termene.csv) anul școlar, documentul,
-data exactă și stadiul verificării. Cere confirmarea școlii/inspectoratului dacă
-nu poți stabili o condiție de participare sau un termen.
+- **Nu există concurs propriu al liceelor pentru 50% din locuri.** Varianta din
+  august a fost abandonată. Admiterea se face prin repartizare computerizată
+  după media de la Evaluarea Națională și ordinea opțiunilor.
+- La medii egale contează media claselor V–VIII, apoi nota la română și apoi
+  nota la matematică.
+- Date-cheie: simulare 16–17 martie, CES/romi până la 31 martie, broșura ISMB
+  pe 5 mai, examen pe 22 și 24 iunie, opțiuni 12–16 și 19 iulie, repartizare
+  pe 22 iulie, dosar 23–27 iulie 2027.
+
+Detaliile, sursele și ce nu se știe încă sunt în [SURSE_2027.md](SURSE_2027.md).
+Termenele sunt precompletate în [modele/termene.csv](modele/termene.csv).
+Broșura și erata ISMB pentru 2027 trebuie totuși descărcate când apar.
 
 ## 3. Pregătește analiza fără date personale inutile
 
@@ -55,14 +62,20 @@ unui asistent AI.
 5. Notează separat termenele de înscriere, probe, corecturi și depunere a dosarului.
 6. Confirmă condițiile oricărei etape ulterioare, inclusiv efectul asupra locului
    deja obținut. Nu presupune că o cerere de redistribuire păstrează automat locul.
-7. Verifică sursa indicatorilor BAC și naveta pentru lista scurtă. Istoricul BAC
-   corectat din pachet are surse pe școală, dar acoperire limitată.
+7. Verifică BAC-ul pe mai mulți ani și naveta pentru lista scurtă. Pachetul are
+   rate oficiale 2024–2026 pentru 99 de licee și o serie PlusEdu 2018–2026 pentru 82.
 
 ## 5. Ce pot spune datele și simularea
 
-ZIP-ul include agregate istorice și ancore de ierarhie, cu limite descrise în
-[date_istorice/README.md](date_istorice/README.md). Nu conține liste individuale
-de candidați. Numărul total de locuri din oraș nu garantează un loc într-o listă
+ZIP-ul include **pragurile oficiale complete pentru 2025 și 2026** (toate codurile,
+cu locuri ocupate), **ierarhia completă a Bucureștiului pentru 2024–2026** și
+**ratele oficiale de promovare la BAC pentru 99 de licee**. Limitele sunt descrise
+în [date_istorice/README.md](date_istorice/README.md). Nu conține liste individuale
+de candidați.
+
+În 2026, 144 din 424 de clase nu s-au umplut în prima etapă. La ele „ultima medie”
+nu este un prag. Compară pragurile între ani prin **poziția în ierarhie**, nu
+prin notă: aceeași medie a însemnat poziții diferite în 2025 și în 2026. Numărul total de locuri din oraș nu garantează un loc într-o listă
 restrânsă de preferințe.
 
 Simulatorul generează preferințe necunoscute după un model simplificat. Procentul

@@ -1,0 +1,425 @@
+cod_2026,liceu,specializare,profil,filiera,limba_predare,bilingv,dual,locuri_2026,ocupate_2026,ultima_medie_2026,cod_2025,ultima_medie_2025,ultima_medie_2024
+101,Colegiul Naţional „Sfântul Sava”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,140,140,9.5,101,9.72,9.67
+102,Colegiul Naţional „Sfântul Sava”,Matematică-Informatică,Real,Teoretică,Limba română,Limba engleză,nu,28,28,9.7,102,9.82,9.9
+103,Colegiul Naţional „Sfântul Sava”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,9.62,103,9.82,9.72
+104,Colegiul Naţional „Sfântul Sava”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,9.42,104,9.6,9.52
+105,Colegiul Naţional „I.L.Caragiale”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,84,84,9.22,105,9.47,9.4
+106,Colegiul Naţional „I.L.Caragiale”,Matematică-Informatică,Real,Teoretică,Limba română,Limba germană,nu,14,14,9.22,,,
+107,Colegiul Naţional „I.L.Caragiale”,Matematică-Informatică,Real,Teoretică,Limba română,Limba germană,nu,14,14,9.3,,,
+108,Colegiul Naţional „I.L.Caragiale”,Matematică-Informatică,Real,Teoretică,Limba română,Limba engleză,nu,28,28,9.4,108,9.6,9.6
+109,Colegiul Naţional „I.L.Caragiale”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,9.42,109,9.55,9.48
+110,Colegiul Naţional „I.L.Caragiale”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,9.05,110,9.3,9.17
+111,Colegiul Naţional „I.L.Caragiale”,Filologie,Umanist,Teoretică,Limba română,Limba germană,nu,14,14,8.85,,,
+112,Colegiul Naţional „I.L.Caragiale”,Filologie,Umanist,Teoretică,Limba română,Limba germană,nu,14,14,9.0,,,
+113,Colegiul Naţional „I.L.Caragiale”,Filologie,Umanist,Teoretică,Limba română,Limba engleză,nu,28,28,9.12,113,9.35,9.22
+114,Colegiul Naţional „I.L.Caragiale”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,9.17,114,9.42,9.3
+115,Colegiul Naţional de Informatică „Tudor Vianu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,224,224,9.4,115,9.62,9.62
+116,Colegiul Naţional de Informatică „Tudor Vianu”,Matematică-Informatică,Real,Teoretică,Limba română,Limba germană,nu,28,28,9.45,116,9.67,9.7
+117,Colegiul Naţional de Informatică „Tudor Vianu”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,9.5,,,
+118,Colegiul Naţional „Aurel Vlaicu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,8.05,117,8.7,8.42
+119,Colegiul Naţional „Aurel Vlaicu”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,8.07,118,8.62,8.3
+120,Colegiul Naţional „Aurel Vlaicu”,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,7.95,119,8.57,8.17
+121,Colegiul German „Goethe”,Teor.real spec.germană,Real,Teoretică,Limba germană,,nu,28,28,9.25,120,9.08,9.23
+122,Colegiul German „Goethe”,Matematică-Informatică,Real,Teoretică,Limba germană,,nu,28,28,8.51,121,8.46,8.36
+123,Colegiul German „Goethe”,Filologie,Umanist,Teoretică,Limba germană,,nu,28,28,7.91,122,3.96,7.42
+124,Colegiul German „Goethe”,Teor.uman.spec.germană,Umanist,Teoretică,Limba germană,,nu,28,28,8.76,123,8.9,8.98
+125,Colegiul Național „Ion Neculce”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,84,84,8.9,124,9.22,9.07
+126,Colegiul Național „Ion Neculce”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,9.0,125,9.25,9.1
+127,Colegiul Național „Ion Neculce”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,Limba italiană,nu,28,28,8.97,126,9.17,8.97
+128,Colegiul Național „Ion Neculce”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,8.77,127,9.1,8.95
+129,Colegiul Național „Ion Neculce”,Filologie,Umanist,Teoretică,Limba română,Limba italiană,nu,28,28,8.77,128,9.05,8.87
+130,Colegiul Național „Ion Neculce”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,8.87,129,9.12,8.97
+131,Liceul Teoretic „Jean Monnet”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,8.8,130,9.15,8.97
+132,Liceul Teoretic „Jean Monnet”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,8.87,131,9.1,8.95
+133,Liceul Teoretic „Jean Monnet”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,8.7,132,9.02,8.8
+134,Colegiul Național „Constantin Brâncoveanu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,8.25,133,8.72,8.47
+135,Colegiul Național „Constantin Brâncoveanu”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,8.17,134,8.6,8.22
+136,Colegiul Național „Constantin Brâncoveanu”,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,7.92,135,8.47,8.0
+137,Colegiul Național „Constantin Brâncoveanu”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,7.9,136,8.45,7.9
+138,Liceul Teoretic „Nicolae Iorga”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,9.02,137,9.3,9.2
+139,Liceul Teoretic „Nicolae Iorga”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,9.02,138,9.27,9.17
+140,Liceul Teoretic „Nicolae Iorga”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,Limba engleză,nu,28,28,9.05,139,9.3,9.22
+141,Liceul Teoretic „Nicolae Iorga”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,8.8,140,9.12,8.97
+142,Liceul Teoretic „Nicolae Iorga”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,8.9,141,9.17,9.07
+143,Liceul Teoretic „Alexandru Vlahuţă”,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,8.37,142,8.8,8.57
+144,Liceul Teoretic „Alexandru Vlahuţă”,Filologie,Umanist,Teoretică,Limba română,Limba germană,nu,14,14,7.92,,,
+145,Liceul Teoretic „Alexandru Vlahuţă”,Filologie,Umanist,Teoretică,Limba română,Limba germană,nu,14,14,8.37,,,
+146,Liceul Teoretic Bilingv „Miguel de Cervantes”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,8.82,145,9.15,8.97
+147,Liceul Teoretic Bilingv „Miguel de Cervantes”,Matematică-Informatică,Real,Teoretică,Limba română,Limba spaniolă,nu,28,28,7.95,146,8.8,7.87
+148,Liceul Teoretic Bilingv „Miguel de Cervantes”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,8.72,147,9.0,8.77
+149,Liceul Teoretic Bilingv „Miguel de Cervantes”,Filologie,Umanist,Teoretică,Limba română,Limba spaniolă,nu,28,28,7.82,148,8.47,7.77
+150,Liceul Teoretic Bulgar „Hristo Botev”,Matematică-Informatică,Real,Teoretică,Limba română,Limba bulgară,nu,28,28,3.57,149,6.7,6.45
+151,Liceul Teoretic Bulgar „Hristo Botev”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,6.82,150,7.9,7.42
+152,Liceul Teoretic Bulgar „Hristo Botev”,Filologie,Umanist,Teoretică,Limba română,Limba bulgară,nu,14,11,4.8,151,7.15,6.75
+153,Liceul Teoretic Bulgar „Hristo Botev”,Filologie,Umanist,Teoretică,Limba română,Limba neogreacă,nu,14,11,4.47,152,7.65,7.15
+154,Liceul Teoretic Bulgar „Hristo Botev”,Filologie,Umanist,Teoretică,Limba română,Limba rusă,nu,14,13,4.37,153,7.3,6.75
+155,Liceul Teoretic Bulgar „Hristo Botev”,Filologie,Umanist,Teoretică,Limba română,Limba romani (rromani),nu,14,9,3.55,154,6.6,6.1
+156,Liceul Greco-Catolic „Timotei Cipariu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,6.6,155,8.1,7.7
+157,Colegiul Tehnic „Dinicu Golescu”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,6.42,158,7.8,7.2
+158,Colegiul Tehnic „Media”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,6.4,161,7.77,7.25
+159,Colegiul Tehnic „Valter Mărăcineanu”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,6.35,164,7.5,6.87
+160,Liceul Teoretic „George Călinescu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,84,84,8.62,167,9.0,8.77
+161,Liceul Teoretic „George Călinescu”,Filologie,Umanist,Teoretică,Limba română,,nu,84,84,8.57,168,8.87,8.62
+162,Colegiul Tehnic de Aeronautică „Henri Coandă”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,6.82,169,8.0,7.67
+163,Colegiul Tehnic de Aeronautică „Henri Coandă”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,6.82,170,7.97,7.5
+164,Colegiul Tehnic Feroviar „Mihai I”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,5.32,173,7.72,7.15
+165,Colegiul Tehnic Feroviar „Mihai I”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,34,2.8,174,7.22,6.45
+166,Colegiul Tehnic de Arhitectură și Lucrări Publice „Ioan N. Socolescu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,7.62,178,8.3,7.82
+167,"Liceul ""Dimitrie Paciurea""",Filologie,Umanist,Teoretică,Limba română,,nu,28,28,6.65,183,7.65,
+168,Colegiul Național „Mihai Viteazul”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,224,224,9.15,184,9.4,9.32
+169,Colegiul Național „Mihai Viteazul”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,9.35,185,9.5,9.45
+170,Colegiul Național „Cantemir Vodă”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,112,112,9.15,186,9.35,9.22
+171,Colegiul Național „Cantemir Vodă”,Matematică-Informatică,Real,Teoretică,Limba română,Limba engleză,nu,28,28,9.35,187,9.55,9.42
+172,Colegiul Național „Cantemir Vodă”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,9.25,188,9.37,9.22
+173,Colegiul Național „Iulia Hașdeu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,9.12,189,9.35,9.27
+174,Colegiul Național „Iulia Hașdeu”,Matematică-Informatică,Real,Teoretică,Limba română,Limba engleză,nu,28,28,9.2,190,9.45,9.4
+175,Colegiul Național „Iulia Hașdeu”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,9.25,191,9.45,9.35
+176,Colegiul Național „Iulia Hașdeu”,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,8.95,192,9.22,9.1
+177,Colegiul Național „Iulia Hașdeu”,Filologie,Umanist,Teoretică,Limba română,Limba spaniolă,nu,28,28,8.42,193,8.6,7.92
+178,Colegiul Național „Iulia Hașdeu”,Filologie,Umanist,Teoretică,Limba română,Limba engleză,nu,28,28,9.0,194,9.27,9.15
+179,Colegiul Național „Spiru Haret”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,9.62,195,9.75,9.72
+180,Colegiul Național „Spiru Haret”,Matematică-Informatică,Real,Teoretică,Limba română,Limba engleză,nu,28,28,9.67,196,9.8,9.8
+181,Colegiul Național „Spiru Haret”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,9.57,197,9.72,9.67
+182,Colegiul Național „Spiru Haret”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,9.37,198,9.52,9.42
+183,Colegiul Național „Spiru Haret”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,9.47,199,9.57,9.5
+184,Colegiul Național Bilingv „George Coșbuc”,Matematică-Informatică,Real,Teoretică,Limba română,Limba engleză,nu,56,56,9.22,200,9.5,9.52
+185,Colegiul Național Bilingv „George Coșbuc”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,Limba engleză,nu,28,28,9.3,201,9.57,9.52
+186,Colegiul Național Bilingv „George Coșbuc”,Filologie,Umanist,Teoretică,Limba română,Limba engleză,nu,56,56,9.07,202,9.3,9.22
+187,Colegiul Național Bilingv „George Coșbuc”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,Limba engleză,nu,28,28,9.2,203,9.47,9.4
+188,Colegiul Național „Școala Centrală”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,112,112,8.87,204,9.2,9.05
+189,Colegiul Național „Școala Centrală”,Matematică-Informatică,Real,Teoretică,Limba română,Limba franceză,nu,28,28,8.35,,,
+190,Colegiul Național „Școala Centrală”,Matematică-Informatică,Real,Teoretică,Limba română,Limba franceză,nu,28,28,8.82,,,
+191,Colegiul Național „Școala Centrală”,Filologie,Umanist,Teoretică,Limba română,,nu,84,84,8.77,207,9.02,8.85
+192,Colegiul Național „Școala Centrală”,Filologie,Umanist,Teoretică,Limba română,Limba franceză,nu,28,28,8.45,,,
+193,Colegiul Național „Școala Centrală”,Filologie,Umanist,Teoretică,Limba română,Limba franceză,nu,28,28,8.7,,,
+194,Colegiul Național „Emil Racoviță”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,8.52,210,8.95,8.62
+195,Colegiul Național „Emil Racoviță”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,8.4,211,8.7,8.42
+196,Colegiul Național „Victor Babeș”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,8.35,212,8.85,8.5
+197,Colegiul Național „Victor Babeș”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,112,112,7.75,213,8.47,8.02
+198,Colegiul Național „Victor Babeș”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,7.9,214,8.52,8.15
+199,Colegiul Național „Victor Babeș”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,7.87,215,8.5,8.1
+200,Liceul Teoretic „Ady Endre”,Ştiinţe ale Naturii,Real,Teoretică,Limba maghiară,,nu,28,10,4.78,216,6.38,4.9
+201,Liceul Teoretic „Lucian Blaga”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,7.12,217,8.17,7.7
+202,Liceul Teoretic „Lucian Blaga”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,7.1,218,8.07,7.62
+203,Liceul Teoretic „Lucian Blaga”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,7.45,219,8.05,7.55
+204,Liceul Teoretic „Lucian Blaga”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,7.2,220,8.05,7.65
+205,Liceul Teoretic „Mihail Sadoveanu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,84,84,7.47,221,8.35,7.92
+206,Liceul Teoretic „Mihail Sadoveanu”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,7.6,222,8.3,7.9
+207,Liceul Teoretic „Mihail Sadoveanu”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,7.7,223,8.37,8.02
+208,Liceul Teoretic „C.A. Rosetti”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,84,84,8.7,224,9.02,8.8
+209,Liceul Teoretic „C.A. Rosetti”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,84,84,8.67,225,8.97,8.75
+210,Liceul Teoretic „C.A. Rosetti”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,8.67,226,8.97,8.75
+211,Liceul Teoretic Bilingv „Ita Wegman”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,Limba germană,nu,28,28,7.72,227,8.55,8.05
+212,Liceul Teoretic Bilingv „Ita Wegman”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,Limba germană,nu,28,28,7.67,228,8.42,7.92
+213,Liceul Teoretic „Traian”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,7.2,229,8.17,7.75
+214,Liceul Teoretic „Traian”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,7.12,230,8.07,7.6
+215,Liceul Teoretic „Traian”,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,7.1,231,8.02,7.52
+216,Liceul Teoretic „Traian”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,7.2,232,8.0,7.47
+217,Colegiul Tehnic „Edmond Nicolau”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,6.17,233,6.7,
+218,Colegiul Tehnic „Dimitrie Leonida”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,6.15,239,7.82,7.07
+219,Colegiul Tehnic „Dimitrie Leonida”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,6.32,240,7.67,7.0
+220,Colegiul Tehnic „Dimitrie Leonida”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,6.62,,,
+221,Liceul Tehnologic „Sfântul Pantelimon”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,6.07,244,7.65,7.02
+222,Liceul Tehnologic „Sfântul Pantelimon”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,6.42,245,7.72,7.07
+223,Liceul Tehnologic „Nikola Tesla”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,6.0,,,
+224,Colegiul Național „Matei Basarab”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,112,112,9.4,264,9.55,9.42
+225,Colegiul Național „Matei Basarab”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,9.47,265,9.55,9.42
+226,Colegiul Național „Matei Basarab”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,9.25,266,9.42,9.27
+227,Colegiul Național „Matei Basarab”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,84,84,9.3,267,9.47,9.35
+228,Liceul Teoretic „Alexandru Ioan Cuza”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,112,112,8.9,268,9.22,9.1
+229,Liceul Teoretic „Alexandru Ioan Cuza”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,9.07,269,9.25,9.25
+230,Liceul Teoretic „Alexandru Ioan Cuza”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,8.82,270,9.12,9.0
+231,Liceul Teoretic „Dante Alighieri”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,8.52,271,8.97,8.72
+232,Liceul Teoretic „Dante Alighieri”,Matematică-Informatică,Real,Teoretică,Limba română,Limba italiană,nu,28,28,6.5,272,7.65,6.65
+233,Liceul Teoretic „Dante Alighieri”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,8.65,273,8.97,8.75
+234,Liceul Teoretic „Dante Alighieri”,Ştiinţe ale Naturii,Real,Teoretică,Limba italiană,,nu,28,25,4.77,274,6.77,3.9
+235,Liceul Teoretic „Dante Alighieri”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,8.45,275,8.87,8.67
+236,Liceul Teoretic „Dante Alighieri”,Filologie,Umanist,Teoretică,Limba română,Limba italiană,nu,28,28,6.72,276,8.0,7.32
+237,Liceul Teoretic „Benjamin Franklin”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,7.87,277,8.57,8.1
+238,Liceul Teoretic „Benjamin Franklin”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,7.87,278,8.5,8.02
+239,Liceul Teoretic „Benjamin Franklin”,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,7.8,279,8.35,7.9
+240,Liceul Teoretic „Nichita Stănescu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,7.1,280,8.17,7.67
+241,Liceul Teoretic „Nichita Stănescu”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,112,112,7.27,281,8.02,7.52
+242,Liceul Teoretic „Decebal”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,7.37,282,8.2,7.75
+243,Liceul Teoretic „Decebal”,Filologie,Umanist,Teoretică,Limba română,,nu,84,84,6.9,283,8.0,7.45
+244,Liceul Teoretic „Decebal”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,84,84,6.82,285,7.92,7.42
+245,Colegiul Tehnic „Costin D. Nenițescu”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,6.45,289,7.75,7.25
+246,Colegiul Tehnic „Costin D. Nenițescu”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,6.47,290,7.82,7.2
+247,Colegiul Tehnic „Costin D. Nenițescu”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,6.5,291,7.75,7.2
+248,Colegiul Tehnic „Mihai Bravu”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,6.52,299,7.87,7.35
+249,Liceul Tehnologic Theodor Pallady,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,5.9,310,7.47,6.82
+250,Colegiul Naţional „Mihai Eminescu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,112,112,9.02,315,9.25,9.1
+251,Colegiul Naţional „Mihai Eminescu”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,9.1,316,9.27,9.12
+252,Colegiul Naţional „Mihai Eminescu”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,8.97,317,9.15,8.97
+253,Colegiul Naţional „Mihai Eminescu”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,9.07,318,9.17,9.05
+254,Colegiul Naţional „Gheorghe Şincai”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,140,140,9.17,319,9.47,9.42
+255,Colegiul Naţional „Gheorghe Şincai”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,9.3,320,9.52,9.45
+256,Colegiul Naţional „Gheorghe Şincai”,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,9.05,321,9.35,9.32
+257,Colegiul Naţional „Ion Creangă”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,9.17,322,9.37,9.3
+258,Colegiul Naţional „Ion Creangă”,Matematică-Informatică,Real,Teoretică,Limba română,Limba engleză,nu,28,28,9.3,323,9.45,9.37
+259,Colegiul Naţional „Ion Creangă”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,9.17,324,9.35,9.25
+260,Colegiul Naţional „Ion Creangă”,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,9.02,325,9.2,9.07
+261,Colegiul Naţional „Ion Creangă”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,9.15,326,9.27,9.17
+262,Colegiul Naţional „Octav Onicescu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,112,112,7.97,327,8.65,8.32
+263,Colegiul Naţional „Octav Onicescu”,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,7.9,328,8.52,8.15
+264,Colegiul Naţional „Octav Onicescu”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,8.05,329,8.57,8.17
+265,Colegiul Romano-Catolic „Sfântul Iosif”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,7.95,330,8.6,8.3
+266,Liceul Teologic Adventist „Ştefan Demetrescu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,7.85,331,8.75,8.67
+267,Liceul Teologic Adventist „Ştefan Demetrescu”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,8.3,332,8.57,8.37
+268,Liceul Teologic Adventist „Ştefan Demetrescu”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,7.72,333,8.45,7.95
+269,Liceul Tehnologic de Metrologie „Traian Vuia”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,5.8,334,7.67,7.02
+270,Liceul Tehnologic de Metrologie „Traian Vuia”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,1.8,335,7.6,6.82
+271,Liceul Tehnologic de Metrologie „Traian Vuia”,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,6.02,336,7.62,6.97
+272,Colegiul Naţional „Gheorghe Lazăr”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,84,84,9.7,344,9.82,9.85
+273,Colegiul Naţional „Gheorghe Lazăr”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,84,84,9.67,345,9.8,9.8
+274,Colegiul Naţional „Gheorghe Lazăr”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,9.6,346,9.62,9.57
+275,Colegiul Naţional „Gheorghe Lazăr”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,9.57,347,9.65,9.65
+276,Liceul Teoretic „Ion Barbu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,8.72,348,9.1,8.95
+277,Liceul Teoretic „Ion Barbu”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,8.75,349,9.05,8.87
+278,Liceul Teoretic „Ion Barbu”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,8.65,350,8.92,8.7
+279,Liceul Teoretic „Dimitrie Bolintineanu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,7.45,351,8.32,7.85
+280,Liceul Teoretic „Dimitrie Bolintineanu”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,7.52,352,8.25,7.8
+281,Liceul Teoretic „Dimitrie Bolintineanu”,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,7.62,353,8.22,7.8
+282,Liceul Teoretic „Dimitrie Bolintineanu”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,7.95,354,8.37,7.92
+283,Liceul Teoretic „Ștefan Odobleja”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,84,84,8.15,355,8.65,8.37
+284,Liceul Teoretic „Ștefan Odobleja”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,8.47,356,8.82,8.55
+285,Liceul Teoretic „Ștefan Odobleja”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,8.27,357,8.62,8.3
+286,Liceul Teoretic „Ștefan Odobleja”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,8.35,358,8.67,8.4
+287,Colegiul Tehnic Energetic,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,2.3,359,7.42,6.85
+288,Colegiul Tehnic Energetic,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,5.02,360,7.25,6.67
+289,Liceul Tehnologic „Dimitrie Gusti”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,5.8,365,7.4,6.85
+290,Liceul Tehnologic „Dimitrie Gusti”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,5.77,366,7.42,6.82
+291,Colegiul Tehnologic „Grigore Cerchez”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,6.5,368,7.8,7.1
+292,Colegiul Tehnologic „Grigore Cerchez”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,6.65,369,7.8,7.22
+293,Colegiul Naţional „Elena Cuza”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,9.07,376,9.32,9.22
+294,Colegiul Naţional „Elena Cuza”,Filologie,Umanist,Teoretică,Limba română,Limba engleză,nu,28,28,8.85,377,9.1,9.02
+295,Colegiul Naţional „Elena Cuza”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,8.8,378,9.07,8.95
+296,Colegiul Naţional „Grigore Moisil”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,84,84,9.3,379,9.52,9.52
+297,Colegiul Naţional „Grigore Moisil”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,9.35,380,9.6,9.5
+298,Colegiul Naţional „Grigore Moisil”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,9.0,381,9.25,9.17
+299,Colegiul Naţional „Grigore Moisil”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,9.2,382,9.35,9.3
+300,Liceul Teoretic „Marin Preda”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,7.95,383,8.62,8.22
+301,Liceul Teoretic „Marin Preda”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,7.9,384,8.52,8.07
+302,Liceul Teoretic „Marin Preda”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,7.77,385,8.4,7.97
+303,Liceul Teoretic „Marin Preda”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,7.7,386,8.35,7.9
+304,Colegiul Național „Tudor Vladimirescu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,56,56,8.65,387,9.02,8.82
+305,Colegiul Național „Tudor Vladimirescu”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,56,8.62,388,8.95,8.7
+306,Colegiul Național „Tudor Vladimirescu”,Filologie,Umanist,Teoretică,Limba română,,nu,28,28,8.45,389,8.87,8.6
+307,Colegiul Național „Tudor Vladimirescu”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,8.5,390,8.8,8.5
+308,Liceul Teoretic „Eugen Lovinescu”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,84,84,8.17,391,8.67,8.35
+309,Liceul Teoretic „Eugen Lovinescu”,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,8.22,392,8.55,8.17
+310,Liceul Teoretic „Eugen Lovinescu”,Filologie,Umanist,Teoretică,Limba română,Limba portugheză,nu,28,28,8.15,393,8.5,8.12
+311,Colegiul Tehnic de Poştă și Telecomunicaţii „Gheorghe Airinei”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,56,52,3.47,395,7.6,7.12
+312,Colegiul Tehnic de Poştă și Telecomunicaţii „Gheorghe Airinei”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,84,84,4.4,396,7.45,6.85
+313,Colegiul Tehnic „Petru Maior”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,28,7.75,400,8.4,7.87
+314,Colegiul Tehnic „Petru Maior”,Filologie,Umanist,Teoretică,Limba română,,nu,56,56,7.52,401,8.22,7.75
+315,Colegiul Tehnic „Petru Maior”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,7.65,402,8.22,7.72
+316,Colegiul Tehnic „Iuliu Maniu”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,3.8,410,7.22,6.62
+317,Colegiul Tehnic „Iuliu Maniu”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,84,39,4.17,411,7.07,6.4
+318,Liceul cu Program Sportiv „Mircea Eliade”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,7.55,415,8.17,7.65
+319,Liceul cu Program Sportiv „Mircea Eliade”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,28,28,7.55,416,8.17,7.72
+320,Colegiul Tehnic „Gheorghe Asachi”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,28,7.2,417,8.02,7.4
+321,Colegiul Tehnic „Gheorghe Asachi”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,7.17,418,7.95,7.37
+322,Colegiul Tehnic „Carol I”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,22,4.15,421,7.47,6.72
+323,Colegiul Tehnic „Carol I”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,,nu,56,56,5.55,422,7.6,7.05
+324,Liceul Tehnologic „Dacia”,Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,2,4.95,,,
+400,Colegiul Economic „Virgil Madgearu”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,252,252,8.32,,,
+401,Colegiul Economic „Virgil Madgearu”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,28,8.57,,,
+402,Colegiul Tehnic „Dinicu Golescu”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,24,3.65,,,
+403,Colegiul Tehnic „Dinicu Golescu”,Tehnician în turism / Bucătar,Servicii,Tehnologică,Limba română,,nu,14,14,5.0,,,
+404,Colegiul Tehnic „Dinicu Golescu”,Tehnician în turism / Ospătar (chelner) vânzător în unități de alimentație,Servicii,Tehnologică,Limba română,,nu,14,13,2.47,,,
+405,Colegiul Tehnic „Dinicu Golescu”,Tehnician mecatronist / Mecanic auto,Tehnic,Tehnologică,Limba română,,nu,56,56,3.1,,,
+406,Colegiul Tehnic „Dinicu Golescu”,Tehnician prelucrări pe mașini cu comandă numerică / Operator la mașini cu comandă numerică,Tehnic,Tehnologică,Limba română,,nu,28,5,2.65,,,
+407,Colegiul Tehnic „Media”,Tehnician audio - video / Operator producție și exploatare film,Tehnic,Tehnologică,Limba română,,nu,28,28,5.47,,,
+408,Colegiul Tehnic „Media”,Tehnician operator procesare text/imagine / Operator producție și exploatare film,Tehnic,Tehnologică,Limba română,,nu,84,72,2.2,,,
+409,Colegiul Tehnic „Media”,Tehnician producție film si televiziune / Operator producție și exploatare film,Tehnic,Tehnologică,Limba română,,nu,84,20,4.4,,,
+410,Colegiul Tehnic „Media”,Tehnician poligraf / Legător,Tehnic,Tehnologică,Limba română,,nu,14,8,2.12,,,
+411,Colegiul Tehnic „Media”,Tehnician poligraf / Tipăritor offset,Tehnic,Tehnologică,Limba română,,nu,14,11,3.62,,,
+412,Colegiul Tehnic „Valter Mărăcineanu”,Tehnician în gastronomie / Bucătar,Servicii,Tehnologică,Limba română,,nu,28,22,2.75,,,
+413,Colegiul Tehnic „Valter Mărăcineanu”,Tehnician în hotelărie / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,6,3.67,,,
+414,Colegiul Tehnic „Valter Mărăcineanu”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,6,4.9,,,
+415,Colegiul Tehnic de Aeronautică „Henri Coandă”,Tehnician în instalații electrice / Electrician exploatare joasă tensiune,Tehnic,Tehnologică,Limba română,,nu,28,28,3.67,,,
+416,Colegiul Tehnic de Aeronautică „Henri Coandă”,Tehnician aviație / Electromecanic utilaje și instalații industriale,Tehnic,Tehnologică,Limba română,,nu,28,28,5.7,,,
+417,Colegiul Tehnic de Aeronautică „Henri Coandă”,Tehnician instalații de bord (avion) / Electromecanic instalații și aparatură de bord aeronave,Tehnic,Tehnologică,Limba română,,nu,28,28,5.6,,,
+418,Colegiul Tehnic de Aeronautică „Henri Coandă”,Tehnician mecatronist / Mecanic echipamente hidraulice și pneumatice,Tehnic,Tehnologică,Limba română,,nu,28,28,5.35,,,
+419,Colegiul Tehnic de Aeronautică „Henri Coandă”,Tehnician proiectant CAD / Mecanic echipamente hidraulice și pneumatice,Tehnic,Tehnologică,Limba română,,nu,28,28,3.32,,,
+420,Colegiul Tehnic „Mircea cel Bătrân”,Tehnician în activități economice / Recepționer - distribuitor,Servicii,Tehnologică,Limba română,,nu,112,40,3.07,,,
+421,Colegiul Tehnic „Mircea cel Bătrân”,Tehnician mecanic pentru intreținere și reparații / Tinichigiu vopsitor auto,Tehnic,Tehnologică,Limba română,,nu,28,11,2.3,,,
+422,Colegiul Tehnic „Mircea cel Bătrân”,Tehnician proiectant CAD / Mecanic auto,Tehnic,Tehnologică,Limba română,,nu,28,5,2.22,,,
+423,Colegiul Tehnic „Mircea cel Bătrân”,Tehnician transporturi / Mecanic auto,Tehnic,Tehnologică,Limba română,,nu,28,1,4.87,,,
+424,Colegiul Tehnic de Arhitectură și Lucrări Publice „Ioan N. Socolescu”,Tehnician desenator pentru construcții și instalații / Constructor structuri monolite,Tehnic,Tehnologică,Limba română,,nu,28,28,6.8,,,
+425,Colegiul Tehnologic „Viaceslav Harnaj”,Tehnician horticultor / Grădinar urban,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,13,2.4,,,
+426,Colegiul Tehnologic „Viaceslav Harnaj”,Tehnician pentru animale de companie / Zootehnist,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,10,3.47,,,
+427,Colegiul Tehnologic „Viaceslav Harnaj”,Tehnician veterinar / Zootehnist,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,9,3.05,,,
+428,Colegiul Tehnologic „Viaceslav Harnaj”,Tehnician în agroturism / Lucrător în agroturism,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,3,2.47,,,
+429,Colegiul Tehnologic „Viaceslav Harnaj”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,56,7,2.52,,,
+430,Colegiul Tehnologic „Viaceslav Harnaj”,Organizator banqueting / Ospătar (chelner) vânzător în unități de alimentație,Servicii,Tehnologică,Limba română,,nu,28,7,4.45,,,
+431,Colegiul Tehnologic „Viaceslav Harnaj”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,9,3.85,,,
+432,Colegiul Tehnic „Edmond Nicolau”,Tehnician în activități economice / Recepționer - distribuitor,Servicii,Tehnologică,Limba română,,nu,28,28,4.72,,,
+433,Colegiul Tehnic „Edmond Nicolau”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,28,3.82,,,
+434,Colegiul Tehnic „Edmond Nicolau”,Tehnician electrician electronist auto / Electrician auto,Tehnic,Tehnologică,Limba română,,nu,28,25,2.6,,,
+435,Colegiul Tehnic „Edmond Nicolau”,Tehnician operator roboți industriali / Operator la roboți industriali,Tehnic,Tehnologică,Limba română,,nu,28,6,2.45,,,
+436,Colegiul Tehnic „Edmond Nicolau”,Tehnician mecatronist / Mecanic echipamente hidraulice și pneumatice,Tehnic,Tehnologică,Limba română,,nu,28,4,2.25,,,
+437,Liceul Tehnologic „Sfântul Pantelimon”,Tehnician mecanic pentru intreținere și reparații / Mecanic de mecanică fină,Tehnic,Tehnologică,Limba română,,nu,28,24,3.32,,,
+438,Liceul Tehnologic „Constantin Brâncuși”,Tehnician ecolog și protecția calității mediului / Nu se aplică,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,28,5.0,,,
+439,Liceul Tehnologic „Constantin Brâncuși”,Tehnician în achiziții și contractări / Recepționer - distribuitor,Servicii,Tehnologică,Limba română,,nu,28,16,4.05,,,
+440,Liceul Tehnologic „Constantin Brâncuși”,Tehnician în activități economice / Recepționer - distribuitor,Servicii,Tehnologică,Limba română,,nu,28,28,5.32,,,
+441,Liceul Tehnologic „Constantin Brâncuși”,Tehnician în administrație / Recepționer - distribuitor,Servicii,Tehnologică,Limba română,,nu,28,15,4.6,,,
+442,Liceul Tehnologic „Constantin Brâncuși”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,21,3.27,,,
+443,Liceul Tehnologic „Constantin Brâncuși”,Tehnician designer mobila și amenajări interioare / Tâmplar universal,Tehnic,Tehnologică,Limba română,,nu,28,27,2.72,,,
+444,Liceul Tehnologic „Constantin Brâncuși”,Tehnician proiectant produse finite din lemn / Tâmplar universal,Tehnic,Tehnologică,Limba română,,nu,28,2,1.75,,,
+445,Liceul Tehnologic „Ion I.C. Brătianu”,Tehnician în industria alimentară / Brutar - patiser - preparator produse făinoase,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,28,3.97,,,
+446,Liceul Tehnologic „Ion I.C. Brătianu”,Organizator banqueting / Ospătar (chelner) vânzător în unități de alimentație,Servicii,Tehnologică,Limba română,,nu,28,19,3.15,,,
+447,Liceul Tehnologic „Ion I.C. Brătianu”,Tehnician în gastronomie / Bucătar,Servicii,Tehnologică,Limba română,,nu,28,6,2.8,,,
+448,Liceul Tehnologic „Ion I.C. Brătianu”,Tehnician în gastronomie / Cofetar-patiser,Servicii,Tehnologică,Limba română,,nu,28,4,1.7,,,
+449,Liceul Tehnologic „Ion I.C. Brătianu”,Tehnician în instalații electrice / Electrician sisteme fotovoltaice,Tehnic,Tehnologică,Limba română,,nu,28,11,1.9,,,
+450,Liceul Tehnologic „Ion I.C. Brătianu”,Tehnician mecanic pentru intreținere și reparații / Mecanic auto,Tehnic,Tehnologică,Limba română,,nu,28,11,3.3,,,
+451,Liceul Tehnologic „Ion I.C. Brătianu”,Tehnician mecanic pentru intreținere și reparații / Tinichigiu vopsitor auto,Tehnic,Tehnologică,Limba română,,nu,28,3,4.37,,,
+452,Liceul Tehnologic „Ion I.C. Brătianu”,Tehnician prelucrări mecanice / Mecanic de mecanică fină,Tehnic,Tehnologică,Limba română,,nu,56,1,5.15,,,
+453,Liceul Tehnologic „Ion I.C. Brătianu”,Tehnician proiectant CAD / Mecanic de mecanică fină,Tehnic,Tehnologică,Limba română,,nu,28,1,5.37,,,
+454,Liceul Tehnologic „Nikola Tesla”,Tehnician horticultor / Horticultor,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,28,4.4,,,
+455,Liceul Tehnologic „Nikola Tesla”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,28,4.32,,,
+456,Liceul Tehnologic „Nikola Tesla”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,28,4.4,,,
+457,Liceul Tehnologic „Nikola Tesla”,Tehnician electrician electronist auto / Electrician auto,Tehnic,Tehnologică,Limba română,,nu,28,28,3.95,,,
+458,Liceul Tehnologic „Nikola Tesla”,Tehnician în automatizări / Electronist aparate și echipamente,Tehnic,Tehnologică,Limba română,,nu,28,22,2.92,,,
+459,Colegiul Economic „A.D.Xenopol”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,168,168,7.75,,,
+460,Colegiul Economic „A.D.Xenopol”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,56,56,7.62,,,
+461,Colegiul Economic „Hermes”,Tehnician în achiziții și contractări / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,28,7.02,,,
+462,Colegiul Economic „Hermes”,Tehnician în activități de comerț / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,28,6.7,,,
+463,Colegiul Economic „Hermes”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,112,112,6.85,,,
+464,Colegiul Economic „Hermes”,Tehnician în administrație / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,28,6.75,,,
+465,Colegiul Economic „Hermes”,Tehnician în hotelărie / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,28,6.62,,,
+466,Colegiul Economic „Hermes”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,56,56,6.42,,,
+467,Colegiul Economic „Nicolae Kretzulescu”,Tehnician în achiziții și contractări / Recepționer - distribuitor,Servicii,Tehnologică,Limba română,,nu,28,28,8.42,,,
+468,Colegiul Economic „Nicolae Kretzulescu”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,140,140,8.25,,,
+469,Colegiul Economic „Nicolae Kretzulescu”,Tehnician în administrație / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,28,8.25,,,
+470,Colegiul Economic „Nicolae Kretzulescu”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,28,8.3,,,
+471,Colegiul Tehnic „Costin D. Nenițescu”,Tehnician chimist de laborator / Operator industria chimică anorganică,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,28,5.9,,,
+472,Colegiul Tehnic „Costin D. Nenițescu”,Tehnician chimist de laborator / Operator industria chimică organică,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,28,4.72,,,
+473,Colegiul Tehnic „Costin D. Nenițescu”,Tehnician chimist de laborator / Operator industria de medicamente și produse cosmetice,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,28,3.72,,,
+474,Colegiul Tehnic „Costin D. Nenițescu”,Tehnician analize produse alimentare / Operator în prelucrarea legumelor și fructelor,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,28,3.02,,,
+475,Colegiul Tehnic „Costin D. Nenițescu”,Tehnician ecolog și protecția calității mediului / Nu se aplică,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,56,28,3.87,,,
+476,Colegiul Tehnic „Anghel Saligny”,Tehnician ecolog și protecția calității mediului / Nu se aplică,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,28,5.52,,,
+477,Colegiul Tehnic „Anghel Saligny”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,84,49,3.67,,,
+478,Colegiul Tehnic „Anghel Saligny”,Tehnician instalator pentru construcții / Instalator de instalații tehnico-sanitare și de gaze,Tehnic,Tehnologică,Limba română,,nu,28,21,3.32,,,
+479,Colegiul Tehnic „Mihai Bravu”,Tehnician în gastronomie / Bucătar,Servicii,Tehnologică,Limba română,,nu,28,28,5.95,,,
+480,Colegiul Tehnic „Mihai Bravu”,Tehnician în gastronomie / Ospătar (chelner) vânzător în unități de alimentație,Servicii,Tehnologică,Limba română,,nu,28,22,2.95,,,
+481,Colegiul Tehnic „Mihai Bravu”,Tehnician în hotelărie / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,56,18,1.75,,,
+482,Colegiul Tehnic „Mihai Bravu”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,17,3.55,,,
+483,Colegiul Tehnic „Mihai Bravu”,Tehnician desenator pentru construcții și instalații / Instalator de instalații tehnico-sanitare și de gaze,Tehnic,Tehnologică,Limba română,,nu,28,28,4.12,,,
+484,Colegiul Tehnic „Mihai Bravu”,Tehnician instalator pentru construcții / Instalator de instalații de încălzire centrală,Tehnic,Tehnologică,Limba română,,nu,14,10,3.1,,,
+485,Colegiul Tehnic „Mihai Bravu”,Tehnician instalator pentru construcții / Instalator de instalații tehnico-sanitare și de gaze,Tehnic,Tehnologică,Limba română,,nu,28,2,4.42,,,
+486,Colegiul Tehnic „Mihai Bravu”,Tehnician în construcții și lucrări publice / Constructor structuri monolite,Tehnic,Tehnologică,Limba română,,nu,56,3,4.85,,,
+487,Colegiul Tehnic „Mihai Bravu”,Tehnician în instalații electrice / Electrician constructor,Tehnic,Tehnologică,Limba română,,nu,14,6,4.67,,,
+488,Liceul Tehnologic „Elie Radu”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,28,5.37,,,
+489,Liceul Tehnologic „Elie Radu”,Tehnician în administrație / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,56,25,2.67,,,
+490,Liceul Tehnologic „Elie Radu”,Tehnician mecanic pentru intreținere și reparații / Mecanic auto,Tehnic,Tehnologică,Limba română,,nu,56,41,2.9,,,
+491,Liceul Tehnologic „Dragomir Hurmuzescu”,Tehnician în activități de comerț / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,26,2.52,,,
+492,Liceul Tehnologic „Dragomir Hurmuzescu”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,112,7,2.75,,,
+493,Liceul Tehnologic „Dragomir Hurmuzescu”,Coafor stilist / Frizer - coafor - manichiurist - pedichiurist,Servicii,Tehnologică,Limba română,,nu,84,84,2.9,,,
+494,Liceul Tehnologic Theodor Pallady,Tehnician electrician electronist auto / Electrician auto,Tehnic,Tehnologică,Limba română,,nu,28,25,1.62,,,
+495,Liceul Tehnologic Theodor Pallady,Tehnician de telecomunicații / Electronist rețele de telecomunicații,Tehnic,Tehnologică,Limba română,,nu,28,23,2.77,,,
+496,Liceul Tehnologic Theodor Pallady,Tehnician în automatizări / Electronist aparate și echipamente,Tehnic,Tehnologică,Limba română,,nu,28,4,2.35,,,
+497,Liceul Tehnologic Theodor Pallady,Tehnician mecanic pentru intreținere și reparații / Mecanic utilaje și instalații în industrie,Tehnic,Tehnologică,Limba română,,nu,28,3,3.7,,,
+498,Liceul Tehnologic Theodor Pallady,Tehnician mecatronist / Mecanic echipamente hidraulice și pneumatice,Tehnic,Tehnologică,Limba română,,nu,28,1,2.5,,,
+499,Liceul Tehnologic Theodor Pallady,Tehnician transporturi / Mecanic auto,Tehnic,Tehnologică,Limba română,,nu,28,14,2.7,,,
+500,Liceul Tehnologic de Metrologie „Traian Vuia”,Tehnician ecolog și protecția calității mediului / Nu se aplică,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,22,3.65,,,
+501,Liceul Tehnologic de Metrologie „Traian Vuia”,Tehnician metrolog / Electrician aparate și echipamente electrice și energetice,Tehnic,Tehnologică,Limba română,,nu,28,10,4.35,,,
+502,Liceul Tehnologic de Metrologie „Traian Vuia”,Tehnician în automatizări / Electronist aparate și echipamente,Tehnic,Tehnologică,Limba română,,nu,28,14,3.2,,,
+503,Liceul Economic Nr. 1,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,196,96,3.6,,,
+504,Liceul Economic Nr. 1,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,28,4.62,,,
+505,Liceul Tehnologic „Dacia”,Tehnician ecolog și protecția calității mediului / Nu se aplică,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,28,2.72,,,
+506,Liceul Tehnologic „Dacia”,Tehnician transporturi / Mecanic auto,Tehnic,Tehnologică,Limba română,,nu,56,16,3.02,,,
+507,Colegiul Tehnic Energetic,Tehnician în hotelărie / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,56,34,1.65,,,
+508,Colegiul Tehnic Energetic,Tehnician energetician / Electrician aparate și echipamente electrice și energetice,Tehnic,Tehnologică,Limba română,,nu,28,21,2.87,,,
+509,Colegiul Tehnic Energetic,Tehnician în instalații electrice / Electrician exploatare joasă tensiune,Tehnic,Tehnologică,Limba română,,nu,28,9,3.55,,,
+510,Colegiul Tehnic Energetic,Tehnician mecatronist / Operator montator subansamble,Tehnic,Tehnologică,Limba română,,nu,28,19,2.6,,,
+511,Colegiul Tehnic De Industrie Alimentară „Dumitru Moţoc”,Tehnician analize produse alimentare / Brutar - patiser - preparator produse făinoase,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,28,4.02,,,
+512,Colegiul Tehnic De Industrie Alimentară „Dumitru Moţoc”,Tehnician analize produse alimentare / Operator în industria malțului și a berii,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,21,2.3,,,
+513,Colegiul Tehnic De Industrie Alimentară „Dumitru Moţoc”,Tehnician analize produse alimentare / Operator în industria zahărului și produselor zaharoase,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,7,2.47,,,
+514,Colegiul Tehnic De Industrie Alimentară „Dumitru Moţoc”,Tehnician în industria alimentară / Operator în industria malțului și a berii,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,14,1,3.8,,,
+515,Colegiul Tehnic De Industrie Alimentară „Dumitru Moţoc”,Tehnician în industria alimentară / Operator în industria zahărului și produselor zaharoase,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,0,,,,
+516,Colegiul Tehnic De Industrie Alimentară „Dumitru Moţoc”,Tehnician în industria alimentară / Preparator produse din carne și pește,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,14,0,,,,
+517,Colegiul Tehnic De Industrie Alimentară „Dumitru Moţoc”,"Tehnician în morărit, panificație și produse făinoase / Brutar - patiser - preparator produse făinoase",Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,0,,,,
+518,Colegiul Tehnic De Industrie Alimentară „Dumitru Moţoc”,Tehnician în prelucrarea produselor de origine animală / Preparator produse din carne și pește,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,0,,,,
+519,Colegiul Tehnic De Industrie Alimentară „Dumitru Moţoc”,"Tehnician electromecanic / Electromecanic utilaje și instalații comerciale, electrocasnice și din industria alimentară",Tehnic,Tehnologică,Limba română,,nu,14,2,2.82,,,
+520,Colegiul Tehnic De Industrie Alimentară „Dumitru Moţoc”,Tehnician electromecanic / Frigotehnist,Tehnic,Tehnologică,Limba română,,nu,14,1,2.15,,,
+521,Liceul Tehnologic „Dimitrie Gusti”,Tehnician prelucrări mecanice / Lăcătuș construcții metalice și utilaj tehnologic,Tehnic,Tehnologică,Limba română,,nu,84,50,1.82,,,
+522,Colegiul Tehnologic „Grigore Cerchez”,Tehnician în achiziții și contractări / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,28,5.47,,,
+523,Colegiul Tehnologic „Grigore Cerchez”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,28,6.2,,,
+524,Colegiul Tehnologic „Grigore Cerchez”,Organizator banqueting / Ospătar (chelner) vânzător în unități de alimentație,Servicii,Tehnologică,Limba română,,nu,28,28,4.67,,,
+525,Colegiul Tehnologic „Grigore Cerchez”,Tehnician în hotelărie / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,25,1.85,,,
+526,Colegiul Tehnologic „Grigore Cerchez”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,21,2.82,,,
+527,Colegiul Tehnologic „Grigore Cerchez”,Tehnician proiectant CAD / Operator montator subansamble,Tehnic,Tehnologică,Limba română,,nu,28,25,3.25,,,
+528,Colegiul Economic „Viilor”,Tehnician în achiziții și contractări / Recepționer - distribuitor,Servicii,Tehnologică,Limba română,,nu,28,28,5.62,,,
+529,Colegiul Economic „Viilor”,Tehnician în activități de comerț / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,28,5.05,,,
+530,Colegiul Economic „Viilor”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,140,63,2.82,,,
+531,Colegiul Economic „Viilor”,Organizator banqueting / Ospătar (chelner) vânzător în unități de alimentație,Servicii,Tehnologică,Limba română,,nu,112,37,2.37,,,
+532,Colegiul Economic „Viilor”,Tehnician în gastronomie / Bucătar,Servicii,Tehnologică,Limba română,,nu,84,23,2.45,,,
+533,Colegiul Economic „Viilor”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,56,41,3.3,,,
+534,Liceul Tehnologic „Sf. Antim Ivireanu”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,56,56,5.5,,,
+535,Colegiul Tehnic de Poştă și Telecomunicaţii „Gheorghe Airinei”,Tehnician în activități de poștă / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,8,2.92,,,
+536,Colegiul Tehnic de Poştă și Telecomunicaţii „Gheorghe Airinei”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,17,4.6,,,
+537,Colegiul Tehnic de Poştă și Telecomunicaţii „Gheorghe Airinei”,Organizator banqueting / Ospătar (chelner) vânzător în unități de alimentație,Servicii,Tehnologică,Limba română,,nu,28,10,4.4,,,
+538,Colegiul Tehnic de Poştă și Telecomunicaţii „Gheorghe Airinei”,Tehnician în gastronomie / Bucătar,Servicii,Tehnologică,Limba română,,nu,28,1,6.87,,,
+539,Colegiul Tehnic de Poştă și Telecomunicaţii „Gheorghe Airinei”,Tehnician de telecomunicații / Electronist rețele de telecomunicații,Tehnic,Tehnologică,Limba română,,nu,28,10,4.8,,,
+540,Colegiul Tehnic de Poştă și Telecomunicaţii „Gheorghe Airinei”,Tehnician operator telematică / Electronist rețele de telecomunicații,Tehnic,Tehnologică,Limba română,,nu,28,20,3.7,,,
+541,Colegiul Tehnic „Petru Maior”,Tehnician ecolog și protecția calității mediului / Nu se aplică,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,28,7.07,,,
+542,Colegiul Tehnic „Petru Maior”,Tehnician în instalații electrice / Electrician exploatare joasă tensiune,Tehnic,Tehnologică,Limba română,,nu,28,28,6.4,,,
+543,Colegiul Tehnic „Petru Maior”,Tehnician mecatronist / Operator montator subansamble,Tehnic,Tehnologică,Limba română,,nu,28,28,6.17,,,
+544,Liceul Tehnologic „Petru Poni”,Tehnician în activități economice / Recepționer - distribuitor,Servicii,Tehnologică,Limba română,,nu,84,41,2.65,,,
+545,Liceul Tehnologic „Petru Poni”,Tehnician în instalații electrice / Electrician exploatare joasă tensiune,Tehnic,Tehnologică,Limba română,,nu,56,5,2.95,,,
+546,Liceul Tehnologic „Petru Poni”,Tehnician transporturi / Operator la mașini cu comandă numerică,Tehnic,Tehnologică,Limba română,,nu,56,4,3.55,,,
+547,Colegiul Tehnic „Iuliu Maniu”,Tehnician în hotelărie / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,26,2.92,,,
+548,Colegiul Tehnic „Iuliu Maniu”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,7,3.65,,,
+549,Colegiul Tehnic „Iuliu Maniu”,Tehnician electrician electronist auto / Electrician auto,Tehnic,Tehnologică,Limba română,,nu,28,8,4.65,,,
+550,Colegiul Tehnic „Iuliu Maniu”,Tehnician transporturi / Mecanic auto,Tehnic,Tehnologică,Limba română,,nu,56,22,2.65,,,
+551,Colegiul Tehnic „Gheorghe Asachi”,Tehnician designer vestimentar / Confecționer produse textile,Tehnic,Tehnologică,Limba română,,nu,56,56,5.22,,,
+552,Colegiul Tehnic „Gheorghe Asachi”,Tehnician multimedia / Operator producție și exploatare film,Tehnic,Tehnologică,Limba română,,nu,28,28,6.52,,,
+553,Colegiul Tehnic „Gheorghe Asachi”,Tehnician producție film si televiziune / Operator producție și exploatare film,Tehnic,Tehnologică,Limba română,,nu,28,28,6.17,,,
+554,Colegiul Tehnic „Carol I”,Tehnician ecolog și protecția calității mediului / Nu se aplică,Resurse naturale și protecția mediului,Tehnologică,Limba română,,nu,28,22,2.82,,,
+555,Colegiul Tehnic „Carol I”,Tehnician operator tehnică de calcul / Electronist aparate și echipamente,Tehnic,Tehnologică,Limba română,,nu,28,12,2.1,,,
+556,Colegiul Tehnic „Carol I”,Tehnician proiectant CAD / Operator montator subansamble,Tehnic,Tehnologică,Limba română,,nu,28,5,4.1,,,
+557,Colegiul Tehnic „Carol I”,Tehnician transporturi / Mecanic auto,Tehnic,Tehnologică,Limba română,,nu,28,6,3.37,,,
+558,Colegiul Economic „Costin C. Kiriţescu”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,112,112,7.57,,,
+559,Colegiul Economic „Costin C. Kiriţescu”,Tehnician în administrație / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,28,7.45,,,
+560,Colegiul Economic „Costin C. Kiriţescu”,Tehnician în hotelărie / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,28,28,7.42,,,
+561,Colegiul Economic „Costin C. Kiriţescu”,Tehnician în turism / Lucrător hotelier,Servicii,Tehnologică,Limba română,,nu,56,56,7.27,,,
+700,Colegiul Tehnic „Dinicu Golescu”,Coafor stilist / Frizer - coafor - manichiurist - pedichiurist,Servicii,Tehnologică,Limba română,,da,28,28,4.9,,,
+701,Colegiul Tehnic „Dinicu Golescu”,Organizator banqueting / Bucătar,Servicii,Tehnologică,Limba română,,da,14,14,3.87,,,
+702,Colegiul Tehnic „Dinicu Golescu”,Organizator banqueting / Ospătar (chelner) vânzător în unități de alimentație,Servicii,Tehnologică,Limba română,,da,14,14,3.27,,,
+703,Colegiul Tehnic „Dinicu Golescu”,Tehnician electrician electronist auto / Electrician auto,Tehnic,Tehnologică,Limba română,,da,28,21,2.1,,,
+704,Colegiul Tehnic „Valter Mărăcineanu”,Tehnician mecatronist / Mecanic auto,Tehnic,Tehnologică,Limba română,,da,28,14,3.17,,,
+705,Colegiul Tehnic „Valter Mărăcineanu”,Tehnician proiectant CAD / Operator montator subansamble,Tehnic,Tehnologică,Limba română,,da,28,2,3.97,,,
+706,Colegiul Tehnic de Aeronautică „Henri Coandă”,Tehnician mecanic pentru intreținere și reparații / Lăcătuș construcții structuri aeronave,Tehnic,Tehnologică,Limba română,,da,14,11,4.07,,,
+707,Colegiul Tehnic de Aeronautică „Henri Coandă”,Tehnician mecanic pentru intreținere și reparații / Mecanic aeronave,Tehnic,Tehnologică,Limba română,,da,14,13,3.4,,,
+708,Colegiul Tehnic „Dimitrie Leonida”,Tehnician ecolog și protecția calității mediului / Nu se aplică,Resurse naturale și protecția mediului,Tehnologică,Limba română,,da,28,28,5.45,,,
+709,Colegiul Tehnic „Dimitrie Leonida”,Tehnician mecatronist / Mecanic echipamente hidraulice și pneumatice,Tehnic,Tehnologică,Limba română,,da,28,28,2.87,,,
+710,Colegiul Tehnic „Dimitrie Leonida”,Tehnician proiectant CAD / Operator la mașini cu comandă numerică,Tehnic,Tehnologică,Limba română,,da,28,8,2.77,,,
+711,Colegiul Tehnic „Dimitrie Leonida”,Tehnician transporturi / Mecanic auto,Tehnic,Tehnologică,Limba română,,da,28,25,2.67,,,
+712,Liceul Tehnologic „Nikola Tesla”,Tehnician în instalații electrice / Electrician exploatare joasă tensiune,Tehnic,Tehnologică,Limba română,,da,28,18,3.07,,,
+713,Colegiul Tehnic „Anghel Saligny”,Tehnician instalator pentru construcții / Instalator de instalații de încălzire centrală,Tehnic,Tehnologică,Limba română,,da,28,26,2.02,,,
+714,Colegiul Tehnic „Anghel Saligny”,Tehnician instalator pentru construcții / Instalator de instalații tehnico-sanitare și de gaze,Tehnic,Tehnologică,Limba română,,da,28,12,2.4,,,
+715,Colegiul Tehnic „Anghel Saligny”,Tehnician în instalații electrice / Electrician constructor,Tehnic,Tehnologică,Limba română,,da,28,28,2.57,,,
+716,Colegiul Tehnic „Mihai Bravu”,Tehnician în instalații electrice / Electrician constructor,Tehnic,Tehnologică,Limba română,,da,28,14,3.52,,,
+717,Liceul Tehnologic „Elie Radu”,Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,da,28,12,2.1,,,
+718,Liceul Tehnologic „Elie Radu”,Tehnician mecanic pentru intreținere și reparații / Mecanic auto,Tehnic,Tehnologică,Limba română,,da,28,13,3.0,,,
+719,Colegiul Economic „Costin C. Kiriţescu”,Tehnician în activități de comerț / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,da,28,28,7.0,,,
+900,"LICEUL PARTICULAR ""ONICESCU-MIHOC""",Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,0,,,,
+901,Liceul Teoretic German „Idees”,Matematică-Informatică,Real,Teoretică,Limba română,Limba germană,nu,15,0,,707,5.37,
+902,Liceul Teoretic German „Idees”,Ştiinţe ale Naturii,Real,Teoretică,Limba română,Limba germană,nu,15,0,,708,5.85,
+903,Liceul Teoretic German „Idees”,Filologie,Umanist,Teoretică,Limba română,Limba germană,nu,15,0,,709,,
+904,Liceul Teoretic German „Idees”,Ştiinţe Sociale,Umanist,Teoretică,Limba română,Limba germană,nu,15,0,,710,,
+905,Liceul Teoretic German „Idees”,Matematică-Informatică,Real,Teoretică,Limba germană,,nu,15,0,,703,9.38,8.41
+906,Liceul Teoretic German „Idees”,Ştiinţe Sociale,Umanist,Teoretică,Limba germană,,nu,15,0,,706,,8.5
+907,"Liceul Teoretic ""Dr. Mioara Mincu""",Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,20,2,5.25,,,
+908,Liceul CONIL,Tehnician în gastronomie / Bucătar,Servicii,Tehnologică,Limba română,,nu,12,0,,,,
+909,"Colegiul UCECOM ""Spiru Haret""",Coafor stilist / Frizer - coafor - manichiurist - pedichiurist,Servicii,Tehnologică,Limba română,,nu,112,4,3.32,,,
+910,"Colegiul UCECOM ""Spiru Haret""",Organizator banqueting / Ospătar (chelner) vânzător în unități de alimentație,Servicii,Tehnologică,Limba română,,nu,28,1,4.05,,,
+911,"Colegiul UCECOM ""Spiru Haret""",Tehnician în gastronomie / Bucătar,Servicii,Tehnologică,Limba română,,nu,28,1,5.55,,,
+912,"Colegiul UCECOM ""Spiru Haret""",Tehnician în activități economice / Comerciant - vânzător,Servicii,Tehnologică,Limba română,,nu,28,0,,,,
+913,"Colegiul UCECOM ""Spiru Haret""",Tehnician mecatronist / Mecanic auto,Tehnic,Tehnologică,Limba română,,nu,28,0,,,,
+914,"Colegiul UCECOM ""Spiru Haret""",Tehnician transporturi / Mecanic auto,Tehnic,Tehnologică,Limba română,,nu,28,0,,,,
+915,"Liceul Teoretic ""Atlas""",Filologie,Umanist,Teoretică,Limba română,,nu,84,0,,723,5.65,3.85
+916,"Liceul Teoretic ""Atlas""",Matematică-Informatică,Real,Teoretică,Limba română,,nu,28,0,,,,
+917,"Liceul Teoretic ""Atlas""",Ştiinţe ale Naturii,Real,Teoretică,Limba română,,nu,28,1,4.92,,,

@@ -113,6 +113,24 @@ def pozitie_la_nota(ancore, nota):
     return poz[-1]
 
 
+def ancore_din_distributie(distributie):
+    """Transformă ierarhia completă în ancore pentru funcțiile de mai sus.
+
+    distributie: lista [media, nr_candidati, prima_pozitie, ultima_pozitie] din
+    date_istorice/ierarhie_completa_2024_2026.json (descrescătoare după medie).
+    Fiecare medie devine ancora (ultima_pozitie, media): ultimul candidat cu
+    acea medie. Exemplu:
+
+        date = json.load(open("date_istorice/ierarhie_completa_2024_2026.json"))
+        ancore = ancore_din_distributie(date["2026"]["distributie"])
+        pozitie_la_nota(ancore, 9.0)   # ultima poziție cu media 9,00 în 2026
+    """
+    ancore = [(int(rand[3]), float(rand[0])) for rand in distributie]
+    if any(a[0] >= b[0] or a[1] <= b[1] for a, b in zip(ancore, ancore[1:])):
+        raise ValueError("distribuția trebuie să fie descrescătoare după medie")
+    return ancore
+
+
 def gaseste_candidat(cod, ancore=None):
     """
     Caută un cod de candidat. Ca să nu descarce 770 de pagini, folosește ancorele

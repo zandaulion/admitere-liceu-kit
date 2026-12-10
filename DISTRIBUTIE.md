@@ -1,7 +1,7 @@
-# Ediția 2026-10-21.1 — distribuție
+# Ediția 2026-12-10.1 — distribuție
 
-Arhiva recomandată pentru familii este `Admitere-Liceu-Kit-2026-10-21.1.zip`, din
-[ediția v2026.10.21.1](https://github.com/zandaulion/admitere-liceu-kit/releases/tag/v2026.10.21.1).
+Arhiva recomandată pentru familii este `Admitere-Liceu-Kit-2026-12-10.1.zip`, din
+[ediția v2026.12.10.1](https://github.com/zandaulion/admitere-liceu-kit/releases/tag/v2026.12.10.1).
 Descarcă și `SHA256SUMS`, apoi verifică înainte de dezarhivare:
 
 ```bash
@@ -9,14 +9,14 @@ sha256sum --check SHA256SUMS
 ```
 
 Pe Fedora comanda este disponibilă prin coreutils. Pe Windows, compară rezultatul
-`Get-FileHash .\Admitere-Liceu-Kit-2026-10-21.1.zip -Algorithm SHA256` cu `SHA256SUMS`.
+`Get-FileHash .\Admitere-Liceu-Kit-2026-12-10.1.zip -Algorithm SHA256` cu `SHA256SUMS`.
 Deschide `START.html` din folderul extras. Citirea locală nu cere rețea;
 verificarea surselor curente și utilizarea unui serviciu AI cer acces la internet.
 
 ## Conținut și excluderi
 
 Arhiva include numai lista explicită din `scripturi/pachet.py`: ghiduri, pagina
-locală, șabloane sintetice, patru agregate JSON, proveniența BAC și patru unelte de analiză,
+locală, șabloane sintetice, șapte agregate JSON și un CSV, proveniența BAC, două generatoare de date și unelte de analiză,
 constructorul pachetului, teste, dependențe și licență. `RELEASE.json` indică
 ediția și revizia sursă. `MANIFEST.sha256` verifică toate fișierele din arhivă,
 cu excepția manifestului însuși; rulează `sha256sum --check MANIFEST.sha256`
@@ -34,7 +34,7 @@ Codul și documentația originale: GPL-3.0-or-later; drepturile surselor terțe 
 
 ## Reproducerea arhivei
 
-Folosește Python 3.12+ și fișierele exacte ale tagului `v2026.10.21.1`. Nu sunt
+Folosește Python 3.12+ și fișierele exacte ale tagului `v2026.12.10.1`. Nu sunt
 necesare dependențe externe pentru constructor. Revizia trebuie să fie SHA-ul
 complet din `RELEASE.json` (sau `git rev-parse HEAD` într-un checkout al tagului):
 

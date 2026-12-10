@@ -34,7 +34,21 @@ câmpurile `scoala`, `total`, `media`; agregatul istoric folosește `liceu`, `lo
 ## Ierarhie
 
 `scripturi/ierarhie.py` include funcțiile offline `nota_la_pozitie` și
-`pozitie_la_nota`, care pot folosi ancorele istorice. Interpolarea este aproximativă.
+`pozitie_la_nota`. `ancore_din_distributie` transformă ierarhia completă într-o
+listă pentru aceste funcții:
+
+```python
+import json, sys
+sys.path.insert(0, "scripturi")
+from ierarhie import ancore_din_distributie, pozitie_la_nota, nota_la_pozitie
+date = json.load(open("date_istorice/ierarhie_completa_2024_2026.json"))
+a25 = ancore_din_distributie(date["2025"]["distributie"])
+a26 = ancore_din_distributie(date["2026"]["distributie"])
+poz = pozitie_la_nota(a25, 9.0)        # ultima poziție cu 9,00 în 2025
+print(poz, nota_la_pozitie(a26, poz))  # nota de la aceeași poziție în 2026
+```
+
+Rezultatul compară poziții, nu prezice praguri.
 Comenzile `curba` și `cauta` accesează portalul online al anului afișat acolo;
 formatul și disponibilitatea lui se pot schimba. `cauta` poate traversa multe
 pagini și afișează rezultate individuale: preferă căutarea manuală locală și nu
@@ -60,3 +74,27 @@ eroarea și iese cu cod nenul. Nu publica rezultatele fără o nouă verificare.
 Setul este limitat la liceele deja prezente în versiunea anterioară, nu la
 întreaga ofertă. PDF-ul și XLSX-ul istorice și generatorul CES nu sunt în ZIP.
 Vezi [date_istorice/README.md](date_istorice/README.md).
+
+## Datele oficiale
+
+`date_istorice/generare_din_date_oficiale.py` reface pragurile, ierarhia și BAC-ul
+oficial. Are nevoie de `openpyxl` (`python -m pip install openpyxl`) și de fișiere
+descărcate manual:
+
+- de pe portalul de admitere, pentru 2025 și 2026:
+  `https://admitere.edu.ro/<an>/repartizare/B/data/specialization.json`, tabelul
+  agregat „Specializări”, nu lista candidaților;
+- de pe [data.gov.ro](https://data.gov.ro/organization/ministerul-educatiei):
+  „Rezultate la Evaluarea Națională” și „Rezultate Bacalaureat sesiunea 1”
+  pentru 2024, 2025 și 2026.
+
+```bash
+python date_istorice/generare_din_date_oficiale.py \
+  --spec spec2025.json spec2026.json \
+  --en en2024.xlsx en2025.xlsx en2026.xlsx \
+  --bac bac2024.xlsx bac2025.xlsx bac2026.xlsx --output refacut
+```
+
+Fișierele de intrare conțin rânduri anonimizate pe candidat. Generatorul scrie
+numai agregate. Nu publica fișierele de intrare și nu le încărca în Issues.
+Portalul de admitere poate fi inaccesibil din afara României.

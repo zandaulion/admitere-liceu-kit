@@ -8,7 +8,9 @@ separatorul virgulă; păstrează codurile ca text. Rândurile DEMO sunt fictive
 - [optiuni.csv](optiuni.csv): preferință, cod, școală, specializare, rută, locuri,
   prag și anul lui, navetă, sursa și verificarea eligibilității.
 - [termene.csv](termene.csv): etapă, termen, sursă, an școlar și stadiu. Termenele
-  sunt intenționat goale: completează-le din documentele oficiale actuale.
+  sunt precompletate din ordinele finale (OMEC 5.831/2026 și 5.815/2026), verificate
+  pe 10 decembrie 2026. Orele și procedurile ISMB se adaugă când apar. Comisia
+  Națională poate modifica termenele, deci reverifică înainte de fiecare etapă.
 - [coduri-demo.json](coduri-demo.json) și [fisa-demo.json](fisa-demo.json):
   trei specializări fictive și lista ordonată pentru exemplul din
   [SCRIPTURI.md](../SCRIPTURI.md). Codurile DEMO nu sunt coduri reale de înscriere.

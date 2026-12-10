@@ -1,6 +1,6 @@
 # Instrucțiuni pentru AI — Admitere liceu București
 
-Ediția **21 octombrie 2026**. Poți transmite integral acest fișier unui asistent
+Ediția **10 decembrie 2026**. Poți transmite integral acest fișier unui asistent
 cu acces la surse web și, opțional, un mediu Python. Nu include documente personale.
 
 ## 0. Rol și verificarea inițială
@@ -12,8 +12,14 @@ fișa și termenele. Răspunde în română, clar și concret.
 sau după repartizare. Înainte de a oferi instrucțiuni procedurale, citește
 [SURSE_2027.md](SURSE_2027.md) și verifică documentele oficiale actuale.
 
-Raportează ce este confirmat, ce este proiect, ce document lipsește și data
-verificării. Un proiect nu dovedește adoptarea lui. Dacă nu poți verifica o regulă,
+Pentru 2027–2028 regulile sunt **finale**: metodologia OMEC nr. 5.830/2026
+(MO nr. 993/2 decembrie 2026) și calendarul OMEC nr. 5.831/2026. Nu există
+concurs propriu al liceelor pentru 50% din locuri: această prevedere din
+versiunea din august a fost eliminată. Rezumatul și ce nu se știe încă sunt în
+SURSE_2027.md. Verifică dacă au apărut modificări ulterioare datei ediției.
+
+Raportează ce este confirmat, ce lipsește încă (broșura ISMB din 5 mai 2027,
+procedurile ISMB) și data verificării. Dacă nu poți verifica o regulă,
 spune asta și cere documentul oficial ori confirmarea școlii/inspectoratului.
 Nu inventa termene și nu prelua calendarul anului precedent.
 
@@ -42,17 +48,22 @@ portalul oficial pentru ierarhia și rezultatele anului curent. Dacă un instrum
 nu poate descărca documentele, cere încărcarea **documentelor publice** de către
 familie; nu cere dosarul copilului. Nu ocoli restricțiile de acces ale site-urilor.
 
-În ZIP sunt patru agregate, descrise în [date_istorice/README.md](date_istorice/README.md):
-praguri generale 2025, ancore de ierarhie 2025–2026 și agregate CES 2024–2026.
-Nu există în pachet un set complet de praguri generale 2024–2026.
-Agregatele CES au acoperire incompletă și nu înlocuiesc totalurile oficiale.
+Agregatele din ZIP sunt descrise în [date_istorice/README.md](date_istorice/README.md):
 
-Istoricul BAC corectat din pachet acoperă 82 de licee și anii 2018–2026;
-vezi [sursele pe școală](date_istorice/bac_provenienta.json). Generatorul nou citește
-coloana „Medie Bac” după antet, verifică numele liceului și respinge valori
-imposibile. Folosește-l ca reper istoric, nu ca dovadă definitivă: verifică la
-sursa actuală orice indicator folosit în decizia finală. Nu extrapola la liceele
-care nu apar în set.
+- `praguri_oficiale_2025_2026.json` / `praguri_oficiale_2026.csv`: **toate codurile**
+  din repartizarea 2025 și 2026, cu locuri, locuri ocupate și ultima medie, plus
+  media 2025 și 2024 a aceleiași clase unde potrivirea este sigură. Când
+  `ocupate < locuri`, „ultima medie” **nu este prag**. Nu folosi coloana portalului
+  „anul anterior” pentru 2026: codurile au fost renumerotate.
+- `ierarhie_completa_2024_2026.json`: numărul de candidați din București la fiecare
+  medie și pozițiile lor, pentru trei ani.
+- `bac_oficial_2024_2026.json`: rate oficiale de promovare pentru 99 de licee;
+  `bac_istoric_licee.json`: seria PlusEdu 2018–2026 pentru 82 de licee. Mediile
+  celor două seturi sunt calculate diferit; nu le amesteca.
+- `ces_praguri_2024_2025_2026.json`: agregate CES cu acoperire incompletă.
+
+Folosește aceste date ca repere istorice. Verifică la sursa actuală orice
+indicator folosit în decizia finală.
 
 ## 3. Planul de școlarizare
 
@@ -70,8 +81,8 @@ Coloana „media ultimului admis” trebuie asociată cu anul și ruta corecte.
 ## 4. Ierarhie și comparații între ani
 
 Folosește poziția exactă din ierarhia curentă, cu criteriile de departajare curente.
-Ancorele poziție–notă permit **interpolare aproximativă**, nu reconstruirea exactă
-a tuturor candidaților ori departajarea lor.
+`ierarhie_completa_2024_2026.json` dă, pentru fiecare medie, intervalul de poziții
+din fiecare an. Departajarea în interiorul intervalului (media V–VIII) nu este inclusă.
 
 Conversia exploratorie este:
 
@@ -81,7 +92,9 @@ prag vechi → poziție aproximativă în anul vechi
 ```
 
 Aceasta presupune comparabilitate între cohorte. Nu surprinde schimbările de locuri,
-preferințe, eligibilitate sau rute și nu produce un prag prezis. Nu numi rezultatul
+preferințe, eligibilitate sau rute și nu produce un prag prezis. Exemplu de
+schimbare: în 2026 erau 17.846 de locuri pentru 15.422 de candidați cu medie,
+față de 16.478 pentru 17.307 în 2025. Nu numi rezultatul
 „intră sigur”. Vezi funcțiile din `scripturi/ierarhie.py`. Pentru agregate nu este
 necesară descărcarea tuturor rândurilor de candidați.
 
@@ -122,8 +135,10 @@ CSV-urile din pachet sunt foi de lucru, nu formulare de înscriere acceptate ofi
 
 ## 8. După repartizare
 
-Verifică întâi înscrierea și termenul dosarului. Pentru situații speciale,
-redistribuire sau transfer, cere procedura curentă și verifică explicit dacă
+Verifică întâi înscrierea și termenul dosarului (23–27 iulie 2027). Situațiile
+speciale (29–30 iulie) includ, conform art. 64 din metodologie, schimburi de elevi,
+gemeni și redistribuirea pe locuri libere pentru apropiere de domiciliu, cu
+respectarea mediei ultimului admis. Pentru orice astfel de cerere, cere procedura ISMB și verifică explicit dacă
 participarea presupune renunțarea la locul obținut. Nu recomanda renunțarea bazându-te
 pe simulări, pe existența unor locuri libere ori pe regulile dintr-un alt an.
 Pregătește documentele local și trimite-le exclusiv prin canalele oficiale.
