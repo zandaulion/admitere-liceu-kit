@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import zipfile
 
-EDITION = "2026-12-10.1"
+EDITION = "2026-12-10.2"
 PREFIX = "Admitere-Liceu-Kit-" + EDITION
 FILES = (
     "README.md", "START.html", "00_CITESTE_MAI_INTAI.md",

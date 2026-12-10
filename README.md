@@ -4,8 +4,8 @@ Ghiduri în română, agregate istorice și scripturi Python opționale pentru
 organizarea opțiunilor de admitere la liceu în București. Poți citi ghidurile
 fără programare și le poți folosi cu un asistent AI.
 
-**[Descarcă pachetul de început — 10 decembrie 2026](https://github.com/zandaulion/admitere-liceu-kit/releases/download/v2026.12.10.1/Admitere-Liceu-Kit-2026-12-10.1.zip)**
-· [Note și SHA-256](https://github.com/zandaulion/admitere-liceu-kit/releases/tag/v2026.12.10.1)
+**[Descarcă pachetul de început — 10 decembrie 2026](https://github.com/zandaulion/admitere-liceu-kit/releases/download/v2026.12.10.2/Admitere-Liceu-Kit-2026-12-10.2.zip)**
+· [Note și SHA-256](https://github.com/zandaulion/admitere-liceu-kit/releases/tag/v2026.12.10.2)
 
 Dezarhivează ZIP-ul și deschide [START.html](START.html) în browser. Pagina
 explică ordinea de citire și conținutul; nu încarcă date și nu cere instalare.
